@@ -50,6 +50,7 @@ public class DashboardController {
         } catch (Exception e) {
             return ResponseEntity.badRequest().build();
         }
+
     }
 
     private String getUserIdFromAuthentication(Authentication authentication) {
